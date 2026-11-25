@@ -9,7 +9,7 @@ Our approach is presented in the following paper accepted to **ICML 2025**:
 
 > **Poly2Vec: Polymorphic Fourier-Based Encoding of Geospatial Objects for GeoAI Applications**  
 > Maria Despoina Siampou*, Jialiang Li*, John Krumm, Cyrus Shahabi, Hua Lu
-> [📄 Check out the paper](https://arxiv.org/pdf/2408.14806)
+> [📄 Paper](https://arxiv.org/pdf/2408.14806)
 
 ## 🔧 Installation
 
